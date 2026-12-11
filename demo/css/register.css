@@ -1,0 +1,122 @@
+/* ==========================================================================
+   REGISTER INTEREST PAGES (register.html, register-venue.html, register-worker.html)
+   Loaded after template.css; uses the same Inter font, navy gradient,
+   yellow (#ffdb15) and teal (#00C2CB) accents.
+   ========================================================================== */
+
+.register-main {
+    display: flex;
+    justify-content: center;
+    padding: 7.5rem 1rem 4rem;
+    min-height: calc(100vh - 60px);
+    box-sizing: border-box;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 640px;
+    align-self: flex-start;
+    background: #fff;
+    color: #1f1f50;
+    border-radius: 24px;
+    padding: 2rem 1.5rem;
+    box-sizing: border-box;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    text-align: left;
+}
+
+.register-card--form {
+    max-width: 760px;
+}
+
+.register-title {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+}
+
+.register-intro {
+    font-weight: 400;
+    font-size: 1.05rem;
+    line-height: 1.5;
+    color: #3a3a6f;
+    margin: 0 0 1.75rem;
+}
+
+/* Choice cards */
+.register-choices {
+    display: grid;
+    gap: 1rem;
+}
+
+.register-choice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.4rem 1.5rem;
+    border: 3px solid #1f1f50;
+    border-radius: 20px;
+    background: #ffdb15;
+    color: #000;
+    font-size: 1.25rem;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-choice--work {
+    background: #00C2CB;
+    color: #00151f;
+}
+
+.register-choice:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(31, 31, 80, 0.2);
+}
+
+.register-choice:focus-visible,
+.register-back:focus-visible {
+    outline: 3px solid #1f1f50;
+    outline-offset: 3px;
+}
+
+.register-choice-arrow {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+/* HubSpot form container */
+.register-form {
+    min-height: 200px;
+}
+
+.register-back {
+    display: inline-block;
+    margin-top: 1.5rem;
+    font-size: 0.95rem;
+    color: #3a3a6f;
+    text-decoration: underline;
+}
+
+.register-back:hover {
+    color: #1f1f50;
+}
+
+@media (min-width: 768px) {
+    .register-main {
+        padding: 10rem 2rem 6rem;
+    }
+
+    .register-card {
+        padding: 3rem;
+    }
+
+    .register-choices {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .register-choice {
+        min-height: 140px;
+        align-items: flex-end;
+    }
+}
